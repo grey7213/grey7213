@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="1200" height="172" role="img" aria-label="Villainy live studio terminal telemetry">
+  <defs>
+    <linearGradient id="term-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A13" />
+      <stop offset="100%" stop-color="#0E1325" />
+    </linearGradient>
+    <linearGradient id="radar-sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="term-clip-d">
+      <rect x="1" y="1" width="1198" height="170" rx="14" />
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+    .cursor { animation: curBlink 1.1s steps(2, start) infinite; }
+    .radar { animation: radarSpin 5.5s linear infinite; transform-origin: 0px 0px; }
+    .dot-ok { animation: okPulse 2.4s ease-in-out infinite; }
+    @keyframes curBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes radarSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes okPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <g clip-path="url(#term-clip-d)">
+    <rect width="1200" height="172" fill="url(#term-bg-d)" />
+    <!-- Top chrome bar -->
+    <rect width="1200" height="32" fill="#FFFFFF" fill-opacity="0.035" />
+    <line x1="0" y1="32" x2="1200" y2="32" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
+    <circle cx="22" cy="16" r="4.5" fill="#F43F5E" fill-opacity="0.8" />
+    <circle cx="38" cy="16" r="4.5" fill="#F59E0B" fill-opacity="0.8" />
+    <circle cx="54" cy="16" r="4.5" fill="#10B981" fill-opacity="0.8" />
+    <text x="74" y="20" class="mono" font-size="11" fill="#64748B">villainy@studio  —  ./status --live</text>
+    <circle class="dot-ok" cx="1102" cy="16" r="3.5" fill="#10B981" />
+    <text x="1114" y="20" class="mono" font-size="10.5" fill="#6EE7B7">ONLINE</text>
+
+    <!-- Terminal lines -->
+    <g class="mono" font-size="12.5">
+      <text x="26" y="62">
+        <tspan fill="#6366F1" font-weight="700">›</tspan>
+        <tspan dx="10" fill="#94A3B8">render.pipeline</tspan>
+        <tspan dx="20" fill="#E2E8F0">HyperFrames · Blender 4.2 Cycles · Seedance 2.5 · RIFE 60fps · WebGPU/WGSL</tspan>
+      </text>
+      <text x="26" y="90">
+        <tspan fill="#38BDF8" font-weight="700">›</tspan>
+        <tspan dx="10" fill="#94A3B8">agent.runtime  </tspan>
+        <tspan dx="20" fill="#E2E8F0">Antigravity · Claude Code · Codex · MCP · TRAE · </tspan>
+        <tspan fill="#34D399" font-weight="600">BlindCritic[PASS]</tspan>
+      </text>
+      <text x="26" y="118">
+        <tspan fill="#F43F5E" font-weight="700">›</tspan>
+        <tspan dx="10" fill="#94A3B8">craft.policy   </tspan>
+        <tspan dx="20" fill="#FDA4AF">anti_slop = true</tspan>
+        <tspan fill="#64748B">  |  </tspan>
+        <tspan fill="#FDE68A">template_noise = 0</tspan>
+        <tspan fill="#64748B">  |  </tspan>
+        <tspan fill="#C4B5FD">real_demos_only = true</tspan>
+      </text>
+      <text x="26" y="146">
+        <tspan fill="#10B981" font-weight="700">›</tspan>
+        <tspan dx="10" fill="#94A3B8">direct.contact </tspan>
+        <tspan dx="20" fill="#6EE7B7">yjy112508@gmail.com</tspan>
+        <tspan fill="#64748B">  ·  </tspan>
+        <tspan fill="#E2E8F0">wx: villainyjy</tspan>
+        <tspan fill="#64748B">  ·  </tspan>
+        <tspan fill="#7DD3FC">lair.villainy.top</tspan>
+        <tspan class="cursor" dx="8" fill="#38BDF8">▌</tspan>
+      </text>
+    </g>
+
+    <!-- Right-side mini anti-slop oracle radar -->
+    <g transform="translate(1098, 102)">
+      <circle cx="0" cy="0" r="44" fill="#060913" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1" />
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" />
+      <line x1="-44" y1="0" x2="44" y2="0" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
+      <line x1="0" y1="-44" x2="0" y2="44" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
+      <g class="radar">
+        <path d="M 0 0 L 0 -43 A 43 43 0 0 1 36 -23 Z" fill="url(#radar-sweep)" />
+        <line x1="0" y1="0" x2="0" y2="-43" stroke="#67E8F9" stroke-width="1.5" />
+      </g>
+      <circle cx="16" cy="-14" r="2.5" fill="#F43F5E" />
+      <circle cx="-18" cy="12" r="2" fill="#34D399" />
+      <circle cx="0" cy="0" r="3" fill="#F8FAFC" />
+    </g>
+    <text x="1098" y="160" text-anchor="middle" class="mono" font-size="9" letter-spacing="1.2" fill="#64748B">ANTI-SLOP RADAR</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="170" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+</svg>

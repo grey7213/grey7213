@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <defs>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="22%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="78%" stop-color="#F43F5E" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="photon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#67E8F9" stop-opacity="1" />
+      <stop offset="65%" stop-color="#C084FC" stop-opacity="1" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="rail-clip">
+      <rect x="60" y="9" width="1080" height="6" />
+    </clipPath>
+  </defs>
+  <style>
+    .glide { animation: glideX 5.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .spark { animation: sparkPulse 2.7s ease-in-out infinite; transform-origin: 0px 0px; }
+    @keyframes glideX {
+      0% { transform: translateX(-220px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateX(1140px); opacity: 0; }
+    }
+    @keyframes sparkPulse {
+      0%, 100% { opacity: 0.95; transform: scale(1) rotate(45deg); }
+      50% { opacity: 0.45; transform: scale(0.72) rotate(45deg); }
+    }
+  </style>
+  <rect x="60" y="11.25" width="1080" height="1.5" fill="url(#rail)" rx="1" />
+  <g clip-path="url(#rail-clip)">
+    <rect class="glide" x="60" y="10.5" width="200" height="3" fill="url(#photon)" rx="1.5" />
+  </g>
+  <g transform="translate(600, 12)">
+    <rect class="spark" x="-4" y="-4" width="8" height="8" rx="1.2" fill="#818CF8" />
+  </g>
+</svg>

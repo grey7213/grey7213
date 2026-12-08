@@ -1,40 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Villainy (grey7213) - AI Agent Architect, Creative Coding &amp; Tech Creator">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Villainy (grey7213) - AIGC Visual Director, Multi-Agent Architect &amp; Creative Coding">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090C14" />
-      <stop offset="55%" stop-color="#0E1324" />
-      <stop offset="100%" stop-color="#14132C" />
+      <stop offset="0%" stop-color="#05070E" />
+      <stop offset="52%" stop-color="#0A0F1F" />
+      <stop offset="100%" stop-color="#130E29" />
     </linearGradient>
 
-    <radialGradient id="glow-indigo" cx="80%" cy="48%" r="42%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30" />
-      <stop offset="50%" stop-color="#4338CA" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#090C14" stop-opacity="0" />
+    <radialGradient id="aurora-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-amber" cx="88%" cy="22%" r="24%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#090C14" stop-opacity="0" />
+    <radialGradient id="aurora-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="ring-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.75" />
+    <radialGradient id="aurora-crimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.24" />
+      <stop offset="60%" stop-color="#E11D48" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="title-holo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#E0E7FF" />
+      <stop offset="75%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#FDE68A" />
     </linearGradient>
 
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.95" />
-      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.55" />
+    <linearGradient id="ring-holo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="45%" stop-color="#A78BFA" />
+      <stop offset="80%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <linearGradient id="ink-ribbon" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#818CF8" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#F43F5E" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="1" />
       <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
     </linearGradient>
 
-    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    <linearGradient id="plane-fill-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="plane-fill-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.05" />
+    </linearGradient>
+
+    <pattern id="grid-dark" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
     </pattern>
 
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="1198" height="258" rx="18" />
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="1198" height="338" rx="20" />
     </clipPath>
   </defs>
 
@@ -45,16 +85,37 @@
     .mono {
       font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
     }
-    .spin-cw {
-      animation: spinCW 56s linear infinite;
-      transform-origin: 0px 0px;
+    .nebula-1 { animation: driftA 16s ease-in-out infinite; }
+    .nebula-2 { animation: driftB 21s ease-in-out infinite; }
+    .nebula-3 { animation: driftC 18s ease-in-out infinite; }
+    .spin-cw { animation: spinCW 54s linear infinite; transform-origin: 0px 0px; }
+    .spin-ccw { animation: spinCCW 34s linear infinite; transform-origin: 0px 0px; }
+    .orbit-flow-1 { stroke-dasharray: 56 640; animation: orbitFlow 7.5s linear infinite; }
+    .orbit-flow-2 { stroke-dasharray: 42 520; animation: orbitFlowRev 9.5s linear infinite; }
+    .float-1 { animation: floatY 5.8s ease-in-out infinite; }
+    .float-2 { animation: floatY 7.2s ease-in-out -2.4s infinite; }
+    .pulse-live { animation: pulseLive 2.2s ease-in-out infinite; }
+    .beam-glide { animation: beamGlide 4.8s ease-in-out infinite; }
+    .twinkle-1 { animation: twinkle 3.6s ease-in-out infinite; }
+    .twinkle-2 { animation: twinkle 4.9s ease-in-out -1.7s infinite; }
+    .twinkle-3 { animation: twinkle 6.1s ease-in-out -3.1s infinite; }
+    .eq-1 { animation: eqPulse 1.3s ease-in-out infinite; transform-origin: 0px 10px; }
+    .eq-2 { animation: eqPulse 1.05s ease-in-out -0.4s infinite; transform-origin: 0px 10px; }
+    .eq-3 { animation: eqPulse 1.45s ease-in-out -0.8s infinite; transform-origin: 0px 10px; }
+    .eq-4 { animation: eqPulse 1.15s ease-in-out -0.2s infinite; transform-origin: 0px 10px; }
+    .ink-flow { stroke-dasharray: 460; animation: inkWave 9s ease-in-out infinite; }
+
+    @keyframes driftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-28px, 16px) scale(1.08); }
     }
-    .spin-ccw {
-      animation: spinCCW 38s linear infinite;
-      transform-origin: 0px 0px;
+    @keyframes driftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(24px, -20px) scale(1.10); }
     }
-    .pulse-dot {
-      animation: pulseDot 2.6s ease-in-out infinite;
+    @keyframes driftC {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-18px, -14px) scale(1.07); }
     }
     @keyframes spinCW {
       from { transform: rotate(0deg); }
@@ -64,82 +125,192 @@
       from { transform: rotate(360deg); }
       to { transform: rotate(0deg); }
     }
-    @keyframes pulseDot {
+    @keyframes orbitFlow {
+      from { stroke-dashoffset: 696; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes orbitFlowRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 562; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes pulseLive {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0.32; }
+    }
+    @keyframes beamGlide {
+      0% { transform: translateX(-180px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(640px); opacity: 0; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.95; transform: scale(1); }
+      50% { opacity: 0.20; transform: scale(0.65); }
+    }
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes inkWave {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.72; }
+      50% { stroke-dashoffset: -75; opacity: 0.96; }
     }
   </style>
 
-  <g clip-path="url(#card-clip)">
-    <!-- Canvas & ambient lighting -->
-    <rect x="0" y="0" width="1200" height="260" fill="url(#bg-dark)" />
-    <rect x="0" y="0" width="1200" height="260" fill="url(#grid-dark)" />
-    <rect x="0" y="0" width="1200" height="260" fill="url(#glow-indigo)" />
-    <rect x="0" y="0" width="1200" height="260" fill="url(#glow-amber)" />
+  <g clip-path="url(#hero-clip)">
+    <!-- Deep obsidian canvas + coordinate grid -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bg-dark)" />
+    <rect x="0" y="0" width="1200" height="340" fill="url(#grid-dark)" />
 
-    <!-- Subtle editorial corner hairlines -->
-    <path d="M 28 42 L 28 24 L 46 24" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.2" />
-    <path d="M 1172 218 L 1172 236 L 1154 236" fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.2" />
-
-    <!-- Right-side precision astrolabe motif -->
-    <g transform="translate(975, 134)">
-      <!-- Subtle coordinate axes -->
-      <line x1="-145" y1="0" x2="145" y2="0" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
-      <line x1="0" y1="-120" x2="0" y2="120" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
-
-      <!-- Tilted perspective orbital rings -->
-      <ellipse cx="0" cy="0" rx="124" ry="40" transform="rotate(-20)" fill="none" stroke="url(#ring-stroke)" stroke-width="1.25" stroke-opacity="0.7" />
-      <ellipse cx="0" cy="0" rx="94" ry="28" transform="rotate(24)" fill="none" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
-
-      <!-- Slow-rotating outer astrolabe dial -->
-      <g class="spin-cw">
-        <circle cx="0" cy="0" r="98" fill="none" stroke="#818CF8" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="2 8" />
-        <circle cx="0" cy="-98" r="3" fill="#F59E0B" />
-        <circle cx="85" cy="49" r="2.2" fill="#818CF8" />
-        <line x1="0" y1="-106" x2="0" y2="-90" stroke="#E2E8F0" stroke-opacity="0.45" stroke-width="1.2" />
-        <line x1="0" y1="90" x2="0" y2="106" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1.2" />
-      </g>
-
-      <!-- Counter-rotating inner precision ring -->
-      <g class="spin-ccw">
-        <circle cx="0" cy="0" r="64" fill="none" stroke="#C084FC" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="18 10 4 10" />
-        <circle cx="64" cy="0" r="2.5" fill="#38BDF8" />
-      </g>
-
-      <!-- Core geometric star -->
-      <circle cx="0" cy="0" r="24" fill="none" stroke="#E2E8F0" stroke-opacity="0.22" stroke-width="1" />
-      <circle cx="0" cy="0" r="5" fill="#F8FAFC" />
-      <circle cx="0" cy="0" r="11" fill="#818CF8" fill-opacity="0.22" />
+    <!-- Living aurora nebula orbs -->
+    <g transform="translate(940, 155)">
+      <circle class="nebula-1" cx="0" cy="0" r="280" fill="url(#aurora-violet)" />
+    </g>
+    <g transform="translate(760, 275)">
+      <circle class="nebula-2" cx="0" cy="0" r="230" fill="url(#aurora-cyan)" />
+    </g>
+    <g transform="translate(1085, 72)">
+      <circle class="nebula-3" cx="0" cy="0" r="195" fill="url(#aurora-crimson)" />
     </g>
 
-    <!-- Top-right edition stamp -->
-    <text x="1142" y="54" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.6" fill="#64748B">EDITION // 2026</text>
+    <!-- Subtle 3D perspective floor wirelines -->
+    <g stroke="#818CF8" stroke-opacity="0.11" stroke-width="1" fill="none">
+      <line x1="650" y1="340" x2="960" y2="215" />
+      <line x1="790" y1="340" x2="960" y2="215" />
+      <line x1="930" y1="340" x2="960" y2="215" />
+      <line x1="1070" y1="340" x2="960" y2="215" />
+      <line x1="1200" y1="322" x2="960" y2="215" />
+      <line x1="740" y1="296" x2="1180" y2="296" stroke-opacity="0.09" />
+      <line x1="815" y1="264" x2="1125" y2="264" stroke-opacity="0.07" />
+    </g>
 
-    <!-- Status pill -->
-    <rect x="64" y="38" width="336" height="28" rx="14" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.35" stroke-width="1" />
-    <circle cx="82" cy="52" r="4" fill="#10B981" class="pulse-dot" />
-    <text x="95" y="56" class="mono" font-size="11" font-weight="600" letter-spacing="1.3" fill="#6EE7B7">OPEN FOR SPONSORSHIPS &amp; AI COLLABS</text>
+    <!-- Corner registration hairlines -->
+    <path d="M 28 46 L 28 24 L 50 24" fill="none" stroke="#94A3B8" stroke-opacity="0.38" stroke-width="1.2" />
+    <path d="M 1172 294 L 1172 316 L 1150 316" fill="none" stroke="#94A3B8" stroke-opacity="0.38" stroke-width="1.2" />
 
-    <!-- Hero Title & Handle -->
-    <text x="64" y="132" class="sans">
-      <tspan font-size="54" font-weight="800" letter-spacing="3.2" fill="#F8FAFC">VILLAINY</tspan>
-      <tspan dx="14" font-size="21" font-weight="400" letter-spacing="1.2" fill="#94A3B8" class="mono">/ grey7213</tspan>
+    <!-- Flowing cyber-ink brush sweep behind astrolabe -->
+    <path class="ink-flow" d="M 730 275 C 805 180, 910 245, 995 145 C 1045 85, 1110 78, 1168 106" fill="none" stroke="url(#ink-ribbon)" stroke-width="2.4" stroke-linecap="round" filter="url(#soft-glow)" />
+
+    <!-- Right-side Kinetic Zero-G 3D Astrolabe + Floating Isometric Planes -->
+    <g transform="translate(955, 174)">
+      <!-- Subtle coordinate crosshairs -->
+      <line x1="-175" y1="0" x2="175" y2="0" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
+      <line x1="0" y1="-138" x2="0" y2="138" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
+
+      <!-- Floating translucent 3D isometric layers (2D->3D spatial peel) -->
+      <g class="float-2">
+        <polygon points="0,-54 78,-14 0,26 -78,-14" fill="url(#plane-fill-2)" stroke="#F43F5E" stroke-opacity="0.38" stroke-width="1" transform="translate(0, 34)" />
+      </g>
+      <g class="float-1">
+        <polygon points="0,-54 78,-14 0,26 -78,-14" fill="url(#plane-fill-1)" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.1" transform="translate(0, -10)" />
+        <line x1="-42" y1="-24" x2="26" y2="-24" stroke="#E0F2FE" stroke-opacity="0.55" stroke-width="1.4" />
+        <line x1="-28" y1="-13" x2="38" y2="-13" stroke="#C4B5FD" stroke-opacity="0.45" stroke-width="1.2" />
+      </g>
+
+      <!-- Tilted orbital ellipses + racing energy pulses -->
+      <g transform="rotate(-22)">
+        <ellipse cx="0" cy="0" rx="146" ry="48" fill="none" stroke="#818CF8" stroke-opacity="0.24" stroke-width="1" />
+        <ellipse class="orbit-flow-1" cx="0" cy="0" rx="146" ry="48" fill="none" stroke="url(#ring-holo)" stroke-width="2.2" stroke-linecap="round" filter="url(#soft-glow)" />
+      </g>
+      <g transform="rotate(26)">
+        <ellipse cx="0" cy="0" rx="118" ry="36" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6" />
+        <ellipse class="orbit-flow-2" cx="0" cy="0" rx="118" ry="36" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" filter="url(#soft-glow)" />
+      </g>
+
+      <!-- Outer rotating precision compass dial -->
+      <g class="spin-cw">
+        <circle cx="0" cy="0" r="118" fill="none" stroke="#A78BFA" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="2 9" />
+        <circle cx="0" cy="-118" r="3.6" fill="#F59E0B" filter="url(#soft-glow)" />
+        <circle cx="102" cy="59" r="2.6" fill="#38BDF8" />
+        <circle cx="-102" cy="59" r="2.2" fill="#F43F5E" />
+        <line x1="0" y1="-127" x2="0" y2="-109" stroke="#F8FAFC" stroke-opacity="0.55" stroke-width="1.2" />
+        <line x1="0" y1="109" x2="0" y2="127" stroke="#F8FAFC" stroke-opacity="0.38" stroke-width="1.2" />
+      </g>
+
+      <!-- Inner counter-rotating holographic ring -->
+      <g class="spin-ccw">
+        <circle cx="0" cy="0" r="76" fill="none" stroke="#C084FC" stroke-opacity="0.36" stroke-width="1.1" stroke-dasharray="24 12 5 12" />
+        <circle cx="76" cy="0" r="2.8" fill="#67E8F9" filter="url(#soft-glow)" />
+      </g>
+
+      <!-- Radiant core star -->
+      <circle cx="0" cy="0" r="14" fill="#818CF8" fill-opacity="0.20" />
+      <circle cx="0" cy="0" r="5" fill="#FFFFFF" filter="url(#soft-glow)" />
+    </g>
+
+    <!-- Twinkling stardust particles -->
+    <g transform="translate(768, 76)"><circle class="twinkle-1" cx="0" cy="0" r="2.2" fill="#67E8F9" /></g>
+    <g transform="translate(835, 290)"><circle class="twinkle-2" cx="0" cy="0" r="1.8" fill="#F59E0B" /></g>
+    <g transform="translate(1132, 232)"><circle class="twinkle-3" cx="0" cy="0" r="2.4" fill="#F43F5E" /></g>
+    <g transform="translate(1062, 58)"><circle class="twinkle-2" cx="0" cy="0" r="1.9" fill="#C4B5FD" /></g>
+    <g transform="translate(705, 198)"><circle class="twinkle-3" cx="0" cy="0" r="1.6" fill="#E0F2FE" /></g>
+
+    <!-- Vermilion artist seal stamp (top-right, subtle cyber-ink signature) -->
+    <g transform="translate(1106, 36)">
+      <rect x="0" y="0" width="46" height="46" rx="6" fill="#E11D48" fill-opacity="0.14" stroke="#F43F5E" stroke-opacity="0.72" stroke-width="1.4" />
+      <rect x="3.5" y="3.5" width="39" height="39" rx="3.5" fill="none" stroke="#F43F5E" stroke-opacity="0.32" stroke-width="0.8" />
+      <text x="23" y="21" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#FDA4AF">V·Y</text>
+      <text x="23" y="35" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#FB7185">2026</text>
+    </g>
+
+    <!-- Top status badge + live Vibe Video equalizer -->
+    <rect x="64" y="42" width="430" height="30" rx="15" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.34" stroke-width="1" />
+    <circle cx="83" cy="57" r="4.2" fill="#10B981" class="pulse-live" filter="url(#soft-glow)" />
+    <text x="97" y="61" class="mono" font-size="11" font-weight="600" letter-spacing="1.3" fill="#6EE7B7">LIVE // OPEN FOR AIGC SPONSORSHIPS &amp; COLLABS</text>
+    <g transform="translate(462, 51)">
+      <rect class="eq-1" x="0" y="0" width="2.5" height="12" rx="1.2" fill="#34D399" />
+      <rect class="eq-2" x="5" y="0" width="2.5" height="12" rx="1.2" fill="#38BDF8" />
+      <rect class="eq-3" x="10" y="0" width="2.5" height="12" rx="1.2" fill="#A78BFA" />
+      <rect class="eq-4" x="15" y="0" width="2.5" height="12" rx="1.2" fill="#F43F5E" />
+    </g>
+
+    <!-- Main Hero Wordmark -->
+    <text x="64" y="148" class="sans">
+      <tspan font-size="64" font-weight="900" letter-spacing="4" fill="url(#title-holo)">VILLAINY</tspan>
+      <tspan dx="16" font-size="22" font-weight="500" letter-spacing="1.4" fill="#94A3B8" class="mono">/ grey7213</tspan>
     </text>
 
     <!-- Subtitle -->
-    <text x="64" y="168" class="sans" font-size="17" font-weight="500" letter-spacing="0.4" fill="#CBD5E1">
-      AI Agent &amp; Skill Architect  ·  Anti-Slop Visual Engineering  ·  Tech Creator
+    <text x="64" y="188" class="sans" font-size="17.5" font-weight="500" letter-spacing="0.45" fill="#CBD5E1">
+      AIGC Visual Director  ·  Multi-Agent &amp; Skill Architect  ·  Creative Coding
     </text>
 
-    <!-- Divider hairline -->
-    <rect x="64" y="190" width="520" height="1.5" fill="url(#accent-line)" />
+    <!-- Kinetic fiber-optic divider line -->
+    <g>
+      <rect x="64" y="212" width="600" height="1.5" fill="#FFFFFF" fill-opacity="0.12" rx="1" />
+      <clipPath id="beam-clip-d">
+        <rect x="64" y="210" width="600" height="5" />
+      </clipPath>
+      <g clip-path="url(#beam-clip-d)">
+        <rect class="beam-glide" x="64" y="211" width="160" height="3" fill="url(#beam-grad)" rx="1.5" />
+      </g>
+    </g>
 
-    <!-- Bottom capability telemetry -->
-    <text x="64" y="218" class="mono" font-size="11.5" letter-spacing="1.6" fill="#94A3B8">
-      AGENT SKILLS  •  MCP PLUGINS  •  CREATIVE CODING  •  AIGC WORKFLOWS
+    <!-- Translucent capability telemetry chips -->
+    <g class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9">
+      <rect x="64" y="240" width="168" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.05" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1" />
+      <text x="148" y="258" text-anchor="middle" fill="#C7D2FE">VIBE VIDEO &amp; CYCLES</text>
+
+      <rect x="242" y="240" width="154" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.05" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1" />
+      <text x="319" y="258" text-anchor="middle" fill="#BAE6FD">AGENT SKILLS &amp; MCP</text>
+
+      <rect x="406" y="240" width="174" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.05" stroke="#F43F5E" stroke-opacity="0.34" stroke-width="1" />
+      <text x="493" y="258" text-anchor="middle" fill="#FECDD3">WEBGPU · THREE · GSAP</text>
+
+      <rect x="590" y="240" width="136" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.05" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1" />
+      <text x="658" y="258" text-anchor="middle" fill="#FDE68A">3D ANTI-SLOP</text>
+    </g>
+
+    <!-- Bottom micro coordinate footer -->
+    <text x="64" y="302" class="mono" font-size="10.5" letter-spacing="1.8" fill="#64748B">
+      3D PORTFOLIO: LAIR.VILLAINY.TOP   //   SHENJI BIANLIANG Y   //   ANTI-MEDIOCRITY STUDIO
     </text>
   </g>
 
-  <!-- Crisp 1px card border -->
-  <rect x="1" y="1" width="1198" height="258" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+  <!-- Card border -->
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
 </svg>
